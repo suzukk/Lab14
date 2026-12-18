@@ -1,0 +1,39 @@
+npm notice run npx
+npm notice run 'playwright' test
+
+Running 3 tests using 1 worker
+
+  ✘  1 [chromium] › tests_pw/login.spec.ts:11:5 › ID locator — demo-v2.html (10.2s)
+  ✓  2 [chromium] › tests_pw/login.spec.ts:17:5 › AI locator — demo-v2.html (228ms)
+  ✓  3 [chromium] › tests_pw/login.spec.ts:23:5 › Role locator — demo-v2.html (199ms)
+
+
+  1) [chromium] › tests_pw/login.spec.ts:11:5 › ID locator — demo-v2.html ──────────────────────────
+
+    TimeoutError: locator.click: Timeout 10000ms exceeded.
+    Call log:
+      - waiting for locator('#loginBtn')
+
+
+      11 | test(`ID locator — ${DEMO}`, async ({ page }) => {
+      12 |   await page.goto(pageUrl(DEMO));
+    > 13 |   await page.locator('#loginBtn').click();
+         |                                   ^
+      14 | });
+      15 |
+      16 | // AI-ийн санал болгосон text-based locator
+        at /home/heloise/Lab14/tests_pw/login.spec.ts:13:35
+
+    Error Context: test-results/login-ID-locator-—-demo-v2-html-chromium/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/login-ID-locator-—-demo-v2-html-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/login-ID-locator-—-demo-v2-html-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests_pw/login.spec.ts:11:5 › ID locator — demo-v2.html ───────────────────────────
+  2 passed (11.9s)

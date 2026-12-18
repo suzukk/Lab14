@@ -1,0 +1,10 @@
+npm notice run npx
+npm notice run 'playwright' test
+
+Running 3 tests using 1 worker
+
+  ✓  1 [chromium] › tests_pw/login.spec.ts:11:5 › ID locator — demo-v1.html (235ms)
+  ✓  2 [chromium] › tests_pw/login.spec.ts:17:5 › AI locator — demo-v1.html (164ms)
+  ✓  3 [chromium] › tests_pw/login.spec.ts:23:5 › Role locator — demo-v1.html (157ms)
+
+  3 passed (1.4s)
